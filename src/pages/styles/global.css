@@ -235,6 +235,47 @@ a:focus-visible {
   line-height: 1.85;
 }
 
+.team-grid {
+  margin-top: 42px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.team-card {
+  min-height: 112px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  border: 1px solid #e8e8e8;
+}
+
+.team-photo,
+.team-initials {
+  width: 112px;
+  height: 112px;
+  flex: 0 0 112px;
+}
+
+.team-photo {
+  object-fit: contain;
+}
+
+.team-initials {
+  display: grid;
+  place-items: center;
+  background: #111;
+  color: #fff;
+  font: 600 19px/1 "Space Grotesk", sans-serif;
+}
+
+.team-card h3 {
+  margin: 0;
+  font: 600 16px/1.35 "Space Grotesk", sans-serif;
+  letter-spacing: -0.035em;
+}
+
 .services {
   padding-top: 74px;
   padding-bottom: 100px;
@@ -628,6 +669,10 @@ a:focus-visible {
 
   .intro-content > p {
     max-width: 480px;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
   }
 
   .services {

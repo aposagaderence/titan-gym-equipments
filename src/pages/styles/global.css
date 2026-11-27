@@ -243,7 +243,7 @@ a:focus-visible {
 }
 
 .team-card {
-  min-height: 112px;
+  min-height: 196px;
   padding: 16px;
   display: flex;
   align-items: center;
@@ -251,23 +251,11 @@ a:focus-visible {
   border: 1px solid #e8e8e8;
 }
 
-.team-photo,
-.team-initials {
-  width: 112px;
-  height: 112px;
-  flex: 0 0 112px;
-}
-
 .team-photo {
+  width: 164px;
+  height: 164px;
+  flex: 0 0 164px;
   object-fit: contain;
-}
-
-.team-initials {
-  display: grid;
-  place-items: center;
-  background: #111;
-  color: #fff;
-  font: 600 19px/1 "Space Grotesk", sans-serif;
 }
 
 .team-card h3 {
@@ -673,6 +661,17 @@ a:focus-visible {
 
   .team-grid {
     grid-template-columns: 1fr;
+  }
+
+  .team-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .team-photo {
+    width: 140px;
+    height: 140px;
+    flex-basis: 140px;
   }
 
   .services {
